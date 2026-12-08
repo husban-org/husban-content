@@ -1,0 +1,21 @@
+name: Build article index
+on:
+  push:
+    paths:
+      - 'articles/**'
+      - '.github/scripts/build_index.py'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  index:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 .github/scripts/build_index.py
+      - name: Commit index.json
+        run: |
+          git config user.name "husban-bot"
+          git config user.email "husban-bot@users.noreply.github.com"
+          git add index.json
+          git diff --cached --quiet || (git commit -m "Update article index" && git push)
