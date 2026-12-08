@@ -1,18 +1,4 @@
 {
  "version": 1,
- "articles": [
-  {
-   "id": "test-lekha",
-   "file": "articles/test-lekha.md",
-   "title": "পরীক্ষার লেখা",
-   "english": "Test article",
-   "tagline": "এক লাইনের সারকথা",
-   "category": "নতুন বিভাগ",
-   "icon": "edit_note",
-   "cover": "images/test-lekha/cover.jpg",
-   "date": "2026-12-08",
-   "seconds": 30,
-   "v": "17337a2102"
-  }
- ]
+ "articles": []
 }
