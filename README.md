@@ -6,7 +6,7 @@ Public articles for the Husban app. The app reads this repo online, so a file ad
 
 1. Upload the picture(s) to `images/<article-name>/` (one folder per article).
 2. Upload the article as `articles/<article-name>.md` (copy `articles/_template.md`).
-3. Wait a minute. An automatic step rebuilds `index.json`. Then the app shows it.
+3. After the change reaches `main`, GitHub Actions rebuilds `index.json`. The app shows the article after Pages publishes the index.
 
 ## Header (top of each .md)
 
@@ -34,4 +34,4 @@ Upload a new file with the same name into the same image folder. The app picks i
 
 ## Do not edit
 
-`index.json` is generated. A file name starting with `_` is ignored.
+`index.json` is generated. A file name starting with `_` is ignored. Keep `.nojekyll` at the root so Pages serves each Markdown file at the URL listed in the index.
